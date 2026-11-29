@@ -67,7 +67,7 @@ Next, I ran `exiftool` against `metadata.jpg`. Since challenge authors often sto
 exiftool -a -u -g1 metadata.jpg
 ```
 
-![ExifTool output showing Image Description KingArthur](./05-extract-metadata.png)
+![ExifTool output showing Image Description KingArthur](./answer.png)
 
 #### What it does:
 This command parses every embedded metadata header inside `metadata.jpg` and organizes the tags into readable categories (`System`, `File`, `JFIF`, and `IFD0`). Looking under the **`---- IFD0 ----`** section revealed the `Image Description` tag directly:
